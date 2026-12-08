@@ -1,0 +1,16 @@
+# user accounts (contains hashed passwords) - never upload
+users.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
